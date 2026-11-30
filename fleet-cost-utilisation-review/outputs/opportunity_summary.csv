@@ -1,0 +1,6 @@
+lever,annual_saving,one_off,confidence,basis
+Dispose of surplus utes,87500,151900,High,7 vehicles above peak demand; holding cost per class
+Hire instead of own for peak-only trucks,76921,0,Medium,Owning cost vs dry hire on the days used; hire rates to be quoted
+Repair vehicles with open fuel alerts,2503,0,High,"Excess litres vs the vehicle's own baseline, annualised"
+Engine-off policy to cut idling by 25%,18246,0,Low,Assumed 25% cut; to be tested in a one-depot pilot
+Stop flagged fuel card spend,14807,0,Medium,High-priority cards only; subject to investigation outcome

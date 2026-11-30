@@ -1,0 +1,47 @@
+card_number,vehicle_id,flagged_txns,flagged_amount,rules,card_vs_engine,priority
+7034 5478 2749 0032,FL-033,6,6325.23,Over tank capacity,0.421,High: repeated + litres not burnt by the engine
+7034 9623 1414 0080,FL-081,4,3959.14,Over tank capacity,0.067,High: repeated + litres not burnt by the engine
+7034 9870 6301 0011,FL-012,18,1872.35,Over 100 km from base; Vehicle not used that day; Wrong fuel product,0.218,High: repeated + litres not burnt by the engine
+7034 4424 1910 0046,FL-047,10,944.56,Vehicle not used that day; Wrong fuel product,0.26,High: repeated + litres not burnt by the engine
+7034 9935 7959 0094,FL-095,4,512.87,Over 100 km from base; Vehicle not used that day,0.078,High: repeated + litres not burnt by the engine
+7034 2077 6160 0023,FL-024,2,500.89,Over 100 km from base; Over tank capacity,0.085,High: repeated + litres not burnt by the engine
+7034 1887 1084 0002,FL-003,2,415.98,Over tank capacity,0.707,High: repeated + litres not burnt by the engine
+7034 2818 4807 0065,FL-066,2,275.62,Over 100 km from base,0.09,High: repeated + litres not burnt by the engine
+7034 5263 1378 0028,FL-029,3,1615.3,Vehicle not used that day,-0.014,Medium: repeated or litres gap
+7034 6749 8423 0109,FL-110,3,347.56,Over 100 km from base; Vehicle not used that day,0.032,Medium: repeated or litres gap
+7034 4687 2050 0019,FL-020,3,372.15,Vehicle not used that day,0.639,Check telematics device first (engine data incomplete)
+7034 2529 3060 0068,FL-069,2,209.79,Vehicle not used that day,0.285,Check telematics device first (engine data incomplete)
+7034 8200 3767 0118,FL-119,1,671.75,Vehicle not used that day,-0.026,"Low: one-off, check and close"
+7034 4684 6583 0036,FL-037,2,651.66,Vehicle not used that day,-0.001,"Low: one-off, check and close"
+7034 6667 7496 0030,FL-031,1,539.91,Vehicle not used that day,0.004,"Low: one-off, check and close"
+7034 2495 7471 0117,FL-118,1,535.34,Vehicle not used that day,-0.068,"Low: one-off, check and close"
+7034 8877 1562 0079,FL-080,1,501.72,Vehicle not used that day,-0.084,"Low: one-off, check and close"
+7034 2611 8365 0099,FL-100,1,489.25,Vehicle not used that day,-0.048,"Low: one-off, check and close"
+7034 7122 7131 0119,FL-120,1,485.63,Vehicle not used that day,-0.053,"Low: one-off, check and close"
+7034 1694 1804 0100,FL-101,1,466.94,Vehicle not used that day,-0.032,"Low: one-off, check and close"
+7034 4818 3233 0029,FL-030,1,425.21,Vehicle not used that day,-0.096,"Low: one-off, check and close"
+7034 2407 9573 0055,FL-056,1,407.57,Vehicle not used that day,-0.084,"Low: one-off, check and close"
+7034 1917 7214 0082,FL-083,1,372.28,Vehicle not used that day,0.025,"Low: one-off, check and close"
+7034 1664 6706 0078,FL-079,1,371.3,Vehicle not used that day,-0.079,"Low: one-off, check and close"
+7034 1772 4226 0103,FL-104,1,344.49,Vehicle not used that day,0.003,"Low: one-off, check and close"
+7034 8976 9468 0050,FL-051,2,299.54,Vehicle not used that day,-0.007,"Low: one-off, check and close"
+7034 2849 8032 0074,FL-075,2,290.24,Vehicle not used that day,0.02,"Low: one-off, check and close"
+7034 8221 8956 0040,FL-041,2,258.25,Vehicle not used that day,0.005,"Low: one-off, check and close"
+7034 5247 5809 0025,FL-026,1,168.21,Vehicle not used that day,0.001,"Low: one-off, check and close"
+7034 2232 8899 0015,FL-016,1,148.78,Vehicle not used that day,0.012,"Low: one-off, check and close"
+7034 6234 7212 0096,FL-097,1,143.85,Vehicle not used that day,0.0,"Low: one-off, check and close"
+7034 4344 6184 0076,FL-077,1,140.33,Vehicle not used that day,-0.01,"Low: one-off, check and close"
+7034 7280 1576 0095,FL-096,1,137.89,Vehicle not used that day,-0.005,"Low: one-off, check and close"
+7034 9064 6488 0064,FL-065,1,136.58,Vehicle not used that day,0.011,"Low: one-off, check and close"
+7034 3410 8553 0115,FL-116,1,135.16,Vehicle not used that day,-0.035,"Low: one-off, check and close"
+7034 8851 6980 0112,FL-113,1,131.01,Vehicle not used that day,-0.02,"Low: one-off, check and close"
+7034 2123 2949 0092,FL-093,1,116.5,Vehicle not used that day,-0.003,"Low: one-off, check and close"
+7034 5024 7100 0012,FL-013,1,114.38,Vehicle not used that day,-0.014,"Low: one-off, check and close"
+7034 2566 6343 0113,FL-114,1,113.71,Vehicle not used that day,-0.004,"Low: one-off, check and close"
+7034 5335 4648 0062,FL-063,1,112.52,Vehicle not used that day,0.004,"Low: one-off, check and close"
+7034 1368 3401 0044,FL-045,1,110.89,Vehicle not used that day,-0.002,"Low: one-off, check and close"
+7034 9792 3583 0041,FL-042,1,110.48,Vehicle not used that day,0.01,"Low: one-off, check and close"
+7034 8193 9210 0111,FL-112,1,108.02,Vehicle not used that day,0.013,"Low: one-off, check and close"
+7034 6168 9060 0073,FL-074,1,105.13,Vehicle not used that day,0.004,"Low: one-off, check and close"
+7034 3614 7412 0049,FL-050,1,103.49,Vehicle not used that day,0.018,"Low: one-off, check and close"
+7034 7557 3657 0013,FL-014,1,99.8,Vehicle not used that day,-0.003,"Low: one-off, check and close"

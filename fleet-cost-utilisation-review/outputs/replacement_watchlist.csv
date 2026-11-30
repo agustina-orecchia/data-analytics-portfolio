@@ -1,0 +1,13 @@
+vehicle_id,class_label,vehicle_class,depot_name,age_years,make_model,maint_cost,fuel_cost,km,workshop_days,maint_per_km,class_median_maint_per_km,vs_class
+FL-038,Service truck (crane body),SVC,Eagle Farm,12,Hino 500 FD crane body,4650.99,4152.61,6864.4,2,0.678,0.251,2.697
+FL-008,Dual-cab ute,UTE,Eagle Farm,8,Ford Ranger XL 4x4,3512.18,3578.67,14424.5,3,0.243,0.123,1.982
+FL-092,Dual-cab ute,UTE,Kunda Park,8,Ford Ranger XL 4x4,1569.69,1544.03,6463.6,2,0.243,0.123,1.976
+FL-031,Heavy tipper (6x4),TIP,Eagle Farm,9,Kenworth T410 tipper,32391.73,34508.05,34359.6,11,0.943,0.493,1.911
+FL-035,Water cart,WTC,Eagle Farm,12,Isuzu FVZ 12kL water cart,16000.74,12977.96,10374.6,7,1.542,0.818,1.884
+FL-034,Water cart,WTC,Eagle Farm,10,Isuzu FVZ 12kL water cart,21340.73,17111.61,13837.0,9,1.542,0.818,1.884
+FL-120,Heavy tipper (6x4),TIP,Wilsonton,14,Isuzu FVZ 260-300 tipper,37697.65,41644.48,41502.1,11,0.908,0.493,1.841
+FL-059,Water cart,WTC,Bundamba,12,Isuzu FVZ 12kL water cart,16807.69,13760.79,11535.8,11,1.457,0.818,1.78
+FL-030,Heavy tipper (6x4),TIP,Eagle Farm,8,Isuzu FVZ 260-300 tipper,34103.46,36691.5,39738.7,19,0.858,0.493,1.74
+FL-066,Dual-cab ute,UTE,Yatala,8,Isuzu D-Max SX 4x4,1622.17,1841.04,7834.2,2,0.207,0.123,1.685
+FL-100,Heavy tipper (6x4),TIP,Kunda Park,10,Kenworth T410 tipper,25066.11,29181.59,30861.3,9,0.812,0.493,1.646
+FL-024,Light tipper truck,LTK,Eagle Farm,8,Isuzu NPR 45-155 tipper,7411.04,5279.83,14146.8,9,0.524,0.319,1.64

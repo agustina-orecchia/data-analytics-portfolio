@@ -1,0 +1,4 @@
+vehicle_id,class_label,depot,baseline_l100,recent_l100,uplift,high_since,alert_week,repaired,weeks_running_high,excess_litres,excess_cost,annualised_cost_if_unfixed
+FL-025,Light tipper truck,BNE,18.3,21.3,0.163,2026-03-30,2026-04-20,2026-06-22,10,161,315,1513
+FL-041,Dual-cab ute,IPS,11.7,13.5,0.153,2026-06-01,2026-06-22,Not yet,26,265,520,960
+FL-093,Dual-cab ute,SCS,11.7,14.0,0.201,2026-08-10,2026-08-31,Not yet,15,246,482,1543

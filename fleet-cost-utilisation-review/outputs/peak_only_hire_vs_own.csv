@@ -1,0 +1,9 @@
+vehicle_id,class_label,depot_name,age_years,days_used,utilisation,cost_to_own,cost_to_hire,saving_if_hired
+FL-033,Heavy tipper (6x4),Eagle Farm,12,46,0.19,57155.74,35880,21275.74
+FL-055,Heavy tipper (6x4),Bundamba,11,60,0.26,62235.78,46800,15435.78
+FL-052,Light tipper truck,Bundamba,2,39,0.16,23889.57,10920,12969.57
+FL-098,Light tipper truck,Kunda Park,10,45,0.19,22793.03,12600,10193.03
+FL-022,Light tipper truck,Eagle Farm,9,61,0.26,22919.43,17080,5839.43
+FL-116,Light tipper truck,Wilsonton,5,70,0.29,23836.45,19600,4236.45
+FL-038,Service truck (crane body),Eagle Farm,12,64,0.27,32650.99,28800,3850.99
+FL-076,Light tipper truck,Yatala,11,70,0.29,22719.91,19600,3119.91

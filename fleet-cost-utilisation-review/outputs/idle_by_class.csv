@@ -1,0 +1,6 @@
+class_label,vehicles,idle_hours,idle_litres,median_idle_share,saving_litres,idle_cost,saving_cost
+Dual-cab ute,59,5469.6,5469.6,0.17,499.64,10732.23,980.37
+Heavy tipper (6x4),18,6617.94,21177.41,0.28,680.22,41553.47,1334.69
+Light tipper truck,22,2255.91,3609.46,0.21,100.47,7082.33,197.14
+Service truck (crane body),10,1740.78,3829.72,0.25,123.7,7514.52,242.71
+Water cart,8,1036.43,3109.29,0.23,50.66,6100.93,99.4

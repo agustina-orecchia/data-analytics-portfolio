@@ -1,0 +1,6 @@
+vehicle_class,class_label,annual_holding_cost,idle_burn_lph,pto_burn_lph,service_interval_km,service_interval_months,benchmark_l_per_100km,typical_resale_new,resale_decline_per_year,dry_hire_day_rate
+UTE,Dual-cab ute,12500,1.0,0.0,15000,6,11.5,58000,0.12,110
+LTK,Light tipper truck,21000,1.6,0.0,20000,6,17.0,95000,0.11,280
+TIP,Heavy tipper (6x4),52000,3.2,0.0,25000,6,46.0,330000,0.1,780
+WTC,Water cart,41000,3.0,6.5,20000,6,40.0,260000,0.1,690
+SVC,Service truck (crane body),28000,2.2,5.0,20000,6,22.0,160000,0.11,450

@@ -1,0 +1,8 @@
+vehicle_id,class_label,depot_name,age_years,days_used,days_available,utilisation,km_12m,annual_holding_cost,est_resale_value,recommendation
+FL-018,Dual-cab ute,Eagle Farm,8,0,238,0.0,0.0,12500,20900.0,Dispose or redeploy
+FL-006,Dual-cab ute,Eagle Farm,8,4,238,0.017,425.0,12500,20900.0,Dispose or redeploy
+FL-003,Dual-cab ute,Eagle Farm,8,20,238,0.084,2263.0,12500,20900.0,Dispose or redeploy
+FL-015,Dual-cab ute,Eagle Farm,7,76,238,0.319,9766.0,12500,23700.0,Dispose or redeploy
+FL-008,Dual-cab ute,Eagle Farm,8,113,237,0.477,14424.0,12500,20900.0,Dispose or redeploy
+FL-043,Dual-cab ute,Bundamba,7,71,238,0.298,8658.0,12500,23700.0,Dispose or redeploy
+FL-090,Dual-cab ute,Kunda Park,8,8,238,0.034,995.0,12500,20900.0,Dispose or redeploy

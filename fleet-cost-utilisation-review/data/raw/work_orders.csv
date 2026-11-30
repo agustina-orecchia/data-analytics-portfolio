@@ -1,0 +1,366 @@
+wo_number,vehicle_id,opened_date,closed_date,wo_type,description,odometer_km,parts_cost,labour_cost,provider
+WO00001,FL-087,2025-12-03,2025-12-08,Breakdown,Roadside breakdown - starter motor,55231,607.9,717.41,External
+WO00002,FL-100,2025-12-04,2025-12-09,Unplanned repair,Alternator,340319,2849.79,2896.23,Internal workshop
+WO00003,FL-114,2025-12-04,2025-12-09,Unplanned repair,Body damage repair,55888,2140.25,2548.6,External
+WO00004,FL-121,2025-12-04,2025-12-06,Breakdown,Roadside breakdown - clutch,188481,3018.04,1320.71,External
+WO00005,FL-120,2025-12-08,2025-12-11,Unplanned repair,Electrical fault,700663,2746.65,2749.78,External
+WO00006,FL-028,2025-12-18,2025-12-23,Unplanned repair,Tipper hoist ram seal,53114,911.78,850.71,Internal workshop
+WO00007,FL-034,2025-12-19,2025-12-26,Breakdown,Roadside breakdown - tipper hoist ram seal,159554,1180.49,752.41,External
+WO00008,FL-037,2026-01-12,2026-01-13,Scheduled service,"20,000 km service",139413,1180.04,688.24,Internal workshop
+WO00009,FL-043,2026-01-12,2026-01-13,Scheduled service,"15,000 km service",185458,600.2,431.86,Internal workshop
+WO00010,FL-080,2026-01-12,2026-01-13,Scheduled service,"25,000 km service",210871,2334.79,1059.52,Internal workshop
+WO00011,FL-063,2026-01-13,2026-01-17,Unplanned repair,Cooling system leak,117792,480.37,297.87,Internal workshop
+WO00012,FL-002,2026-01-14,2026-01-15,Scheduled service,"15,000 km service",4989,371.47,441.18,Internal workshop
+WO00013,FL-028,2026-01-14,2026-01-15,Scheduled service,"25,000 km service",55355,2026.32,919.62,Internal workshop
+WO00014,FL-077,2026-01-15,2026-01-16,Scheduled service,"20,000 km service",183011,1171.43,502.74,Internal workshop
+WO00015,FL-051,2026-01-16,2026-01-17,Scheduled service,"20,000 km service",157136,673.29,801.68,Internal workshop
+WO00016,FL-099,2026-01-19,2026-01-20,Scheduled service,"20,000 km service",5402,530.89,640.39,Internal workshop
+WO00017,FL-117,2026-01-21,2026-01-22,Scheduled service,"20,000 km service",131079,765.99,753.78,External
+WO00018,FL-118,2026-01-22,2026-01-23,Scheduled service,"25,000 km service",111971,2294.0,1590.93,External
+WO00019,FL-010,2026-01-27,2026-01-28,Scheduled service,"15,000 km service",86729,474.66,323.33,Internal workshop
+WO00020,FL-021,2026-01-27,2026-01-28,Scheduled service,"20,000 km service",91951,936.01,492.37,Internal workshop
+WO00021,FL-049,2026-01-27,2026-01-28,Scheduled service,"15,000 km service",31634,469.19,326.49,Internal workshop
+WO00022,FL-074,2026-01-27,2026-01-28,Scheduled service,"15,000 km service",32717,397.41,343.07,Internal workshop
+WO00023,FL-062,2026-01-28,2026-02-02,Breakdown,Roadside breakdown - body damage repair,82315,1371.8,1255.36,External
+WO00024,FL-057,2026-01-28,2026-02-02,Breakdown,Roadside breakdown - suspension bushes,8097,7878.58,3736.47,External
+WO00025,FL-073,2026-01-28,2026-02-01,Unplanned repair,Electrical fault,4207,1326.49,683.46,Internal workshop
+WO00026,FL-030,2026-01-29,2026-02-06,Breakdown,Roadside breakdown - starter motor,296811,7206.91,4046.2,External
+WO00027,FL-054,2026-02-02,2026-02-03,Unplanned repair,Electrical fault,169939,1966.78,1568.87,Internal workshop
+WO00027-CR,FL-054,2026-02-02,2026-02-03,Unplanned repair,Credit note - warranty claim,169939,-1966.78,0.0,Internal workshop
+WO00028,FL-024,2026-02-03,2026-02-04,Scheduled service,"20,000 km service",147258,873.0,606.26,Internal workshop
+WO00029,FL-102,2026-02-04,2026-02-08,Unplanned repair,Air conditioning,4135,1699.82,1192.05,Internal workshop
+WO00030,FL-101,2026-02-05,2026-02-08,Unplanned repair,Clutch,56027,955.34,499.5,Internal workshop
+WO00031,FL-120,2026-02-05,2026-02-06,Scheduled service,"25,000 km service",705953,2470.11,1869.15,External
+WO00032,FL-046,2026-02-09,2026-02-10,Scheduled service,"15,000 km service",25276,378.32,268.06,Internal workshop
+WO00033,FL-069,2026-02-09,2026-02-10,Scheduled service,"15,000 km service",162048,652.29,289.16,Internal workshop
+WO00034,FL-101,2026-02-09,2026-02-10,Scheduled service,"25,000 km service",56308,2226.02,1453.73,Internal workshop
+WO00035,FL-106,2026-02-09,2026-02-10,Scheduled service,"15,000 km service",62087,608.23,303.0,External
+WO00036,FL-003,2026-02-13,2026-02-14,Scheduled service,"15,000 km service",151690,485.33,561.54,Internal workshop
+WO00037,FL-056,2026-02-13,2026-02-14,Scheduled service,"25,000 km service",477046,2705.84,1514.58,Internal workshop
+WO00038,FL-012,2026-02-16,2026-02-20,Breakdown,Roadside breakdown - body damage repair,165054,1399.61,616.4,External
+WO00039,FL-006,2026-02-16,2026-02-17,Scheduled service,"15,000 km service",212663,422.28,485.08,Internal workshop
+WO00040,FL-048,2026-02-16,2026-02-17,Scheduled service,"15,000 km service",69292,401.75,247.46,Internal workshop
+WO00041,FL-031,2026-02-17,2026-02-22,Breakdown,Roadside breakdown - body damage repair,372898,3032.91,2706.23,External
+WO00042,FL-100,2026-02-17,2026-02-19,Unplanned repair,Electrical fault,344690,1850.49,1510.66,Internal workshop
+WO00043,FL-065,2026-02-17,2026-02-18,Scheduled service,"15,000 km service",162420,644.14,366.34,Internal workshop
+WO00044,FL-057,2026-02-18,2026-02-19,Scheduled service,"25,000 km service",10695,1546.52,1417.94,Internal workshop
+WO00045,FL-093,2026-02-18,2026-02-19,Scheduled service,"15,000 km service",93226,604.29,301.66,Internal workshop
+WO00046,FL-029,2026-02-19,2026-02-20,Scheduled service,"25,000 km service",57026,2187.33,1171.71,Internal workshop
+WO00047,FL-113,2026-02-19,2026-02-20,Scheduled service,"15,000 km service",152195,452.84,331.79,External
+WO00048,FL-004,2026-02-20,2026-02-21,Scheduled service,"15,000 km service",156633,640.71,304.73,Internal workshop
+WO00049,FL-007,2026-02-20,2026-02-21,Scheduled service,"15,000 km service",1117,325.33,354.81,Internal workshop
+WO00050,FL-059,2026-02-23,2026-02-24,Scheduled service,"20,000 km service",179051,1853.0,967.22,Internal workshop
+WO00051,FL-091,2026-02-23,2026-02-24,Scheduled service,"15,000 km service",46802,574.88,343.11,Internal workshop
+WO00052,FL-121,2026-02-23,2026-02-24,Scheduled service,"20,000 km service",190057,2022.63,1429.14,External
+WO00053,FL-011,2026-02-26,2026-03-01,Unplanned repair,Cooling system leak,7558,624.29,278.89,Internal workshop
+WO00054,FL-059,2026-02-26,2026-03-03,Unplanned repair,Suspension bushes,179115,1591.8,981.73,Internal workshop
+WO00055,FL-023,2026-02-26,2026-02-27,Scheduled service,"20,000 km service",158737,789.77,959.22,Internal workshop
+WO00056,FL-087,2026-02-26,2026-02-27,Scheduled service,"15,000 km service",59392,363.29,300.66,Internal workshop
+WO00057,FL-079,2026-02-27,2026-02-28,Scheduled service,"25,000 km service",97687,1708.16,1569.44,Internal workshop
+WO00058,FL-085,2026-02-27,2026-02-28,Scheduled service,"20,000 km service",7528,820.99,993.4,Internal workshop
+WO00059,FL-047,2026-03-02,2026-03-03,Scheduled service,"15,000 km service",56724,366.57,422.42,Internal workshop
+WO00060,FL-119,2026-03-02,2026-03-03,Scheduled service,"25,000 km service",566183,3139.23,1403.69,External
+WO00061,FL-068,2026-03-03,2026-03-04,Scheduled service,"15,000 km service",126499,571.93,375.51,Internal workshop
+WO00062,FL-116,2026-03-04,2026-03-05,Scheduled service,"20,000 km service",97839,555.99,610.86,External
+WO00063,FL-026,2026-03-09,2026-03-10,Scheduled service,"20,000 km service",172631,733.77,709.33,Internal workshop
+WO00064,FL-055,2026-03-09,2026-03-10,Scheduled service,"25,000 km service",436544,3447.91,1645.34,Internal workshop
+WO00065,FL-096,2026-03-09,2026-03-10,Scheduled service,"20,000 km service",3969,549.21,562.98,Internal workshop
+WO00066,FL-117,2026-03-10,2026-03-17,Breakdown,Roadside breakdown - cooling system leak,131843,2431.95,1907.65,External
+WO00067,FL-012,2026-03-10,2026-03-11,Scheduled service,"15,000 km service",167053,457.53,478.85,Internal workshop
+WO00068,FL-027,2026-03-11,2026-03-19,Breakdown,Roadside breakdown - cooling system leak,8947,1198.07,1317.36,External
+WO00069,FL-088,2026-03-12,2026-03-13,Scheduled service,"15,000 km service",167543,360.51,351.15,Internal workshop
+WO00070,FL-107,2026-03-12,2026-03-13,Scheduled service,"15,000 km service",94463,543.13,302.49,External
+WO00071,FL-070,2026-03-13,2026-03-14,Scheduled service,"15,000 km service",95326,530.01,234.44,Internal workshop
+WO00072,FL-105,2026-03-13,2026-03-14,Scheduled service,"15,000 km service",163657,428.25,280.16,External
+WO00073,FL-038,2026-03-16,2026-03-17,Scheduled service,"20,000 km service",320229,1002.89,866.83,Internal workshop
+WO00074,FL-040,2026-03-16,2026-03-17,Scheduled service,"15,000 km service",63853,403.87,432.12,Internal workshop
+WO00075,FL-075,2026-03-16,2026-03-17,Scheduled service,"20,000 km service",124894,629.02,574.81,Internal workshop
+WO00076,FL-095,2026-03-16,2026-03-17,Scheduled service,"15,000 km service",106434,562.69,258.17,Internal workshop
+WO00077,FL-029,2026-03-17,2026-03-20,Unplanned repair,Alternator,61399,1267.88,1393.59,Internal workshop
+WO00078,FL-083,2026-03-17,2026-03-19,Unplanned repair,Wheel bearing,57893,1961.45,843.85,Internal workshop
+WO00079,FL-020,2026-03-18,2026-03-19,Scheduled service,"15,000 km service",107264,452.02,330.76,Internal workshop
+WO00080,FL-100,2026-03-18,2026-03-19,Scheduled service,"25,000 km service",346906,1966.82,1529.43,Internal workshop
+WO00081,FL-001,2026-03-20,2026-03-21,Scheduled service,"15,000 km service",87582,604.84,313.16,Internal workshop
+WO00082,FL-013,2026-03-20,2026-03-21,Scheduled service,"15,000 km service",146706,488.52,403.22,Internal workshop
+WO00083,FL-045,2026-03-20,2026-03-21,Scheduled service,"15,000 km service",9059,350.59,323.41,Internal workshop
+WO00084,FL-052,2026-03-20,2026-03-21,Scheduled service,"20,000 km service",26010,693.14,590.85,Internal workshop
+WO00085,FL-090,2026-03-23,2026-03-24,Scheduled service,"15,000 km service",221111,617.7,273.76,Internal workshop
+WO00086,FL-110,2026-03-23,2026-03-24,Scheduled service,"15,000 km service",160268,439.83,228.92,External
+WO00087,FL-114,2026-03-23,2026-03-24,Scheduled service,"15,000 km service",65893,344.06,270.07,External
+WO00088,FL-016,2026-03-24,2026-03-25,Scheduled service,"15,000 km service",3206,411.12,393.8,Internal workshop
+WO00089,FL-063,2026-03-24,2026-03-25,Scheduled service,"15,000 km service",124833,530.61,304.22,Internal workshop
+WO00090,FL-089,2026-03-24,2026-03-25,Scheduled service,"15,000 km service",64806,427.86,265.62,Internal workshop
+WO00091,FL-072,2026-03-26,2026-03-27,Scheduled service,"15,000 km service",67190,339.43,395.91,Internal workshop
+WO00092,FL-018,2026-03-27,2026-03-28,Scheduled service,"15,000 km service",147920,496.48,485.91,Internal workshop
+WO00093,FL-057,2026-03-30,2026-03-31,Unplanned repair,Tipper hoist ram seal,15620,9325.8,4473.35,Internal workshop
+WO00094,FL-061,2026-03-30,2026-03-31,Scheduled service,"20,000 km service",106497,1321.65,726.67,Internal workshop
+WO00095,FL-011,2026-03-31,2026-04-04,Unplanned repair,Electrical fault,10563,1152.52,852.48,Internal workshop
+WO00096,FL-104,2026-03-31,2026-04-01,Unplanned repair,Alternator,131383,898.46,650.34,Internal workshop
+WO00097,FL-067,2026-03-31,2026-04-01,Scheduled service,"15,000 km service",153600,636.44,336.4,Internal workshop
+WO00098,FL-077,2026-04-01,2026-04-07,Breakdown,Roadside breakdown - brake pads and rotors,186237,2220.99,1234.57,External
+WO00099,FL-034,2026-04-01,2026-04-02,Scheduled service,"20,000 km service",161444,1416.5,1645.12,Internal workshop
+WO00100,FL-053,2026-04-01,2026-04-02,Scheduled service,"20,000 km service",180594,957.27,714.16,Internal workshop
+WO00101,FL-054,2026-04-01,2026-04-02,Scheduled service,"20,000 km service",173961,995.78,642.93,Internal workshop
+WO00102,FL-082,2026-04-01,2026-04-02,Scheduled service,"20,000 km service",71572,1149.1,1196.9,Internal workshop
+WO00103,FL-103,2026-04-01,2026-04-02,Scheduled service,"20,000 km service",129934,1207.6,704.65,Internal workshop
+WO00104,FL-008,2026-04-02,2026-04-03,Scheduled service,"15,000 km service",139125,488.62,235.23,Internal workshop
+WO00105,FL-057,2026-04-04,2026-04-06,Unplanned repair,Hydraulic hose,16488,7392.36,4043.46,Internal workshop
+WO00106,FL-014,2026-04-07,2026-04-08,Scheduled service,"15,000 km service",38584,427.01,216.45,Internal workshop
+WO00107,FL-102,2026-04-07,2026-04-08,Scheduled service,"20,000 km service",5411,1408.23,684.76,Internal workshop
+WO00108,FL-078,2026-04-08,2026-04-09,Scheduled service,"20,000 km service",115178,731.55,792.18,Internal workshop
+WO00109,FL-032,2026-04-10,2026-04-11,Scheduled service,"25,000 km service",300615,2536.87,1341.87,Internal workshop
+WO00110,FL-039,2026-04-10,2026-04-11,Scheduled service,"15,000 km service",95844,478.61,311.62,Internal workshop
+WO00111,FL-017,2026-04-13,2026-04-14,Scheduled service,"15,000 km service",111797,546.7,264.96,Internal workshop
+WO00112,FL-092,2026-04-13,2026-04-14,Scheduled service,"15,000 km service",144540,382.11,324.1,Internal workshop
+WO00113,FL-111,2026-04-13,2026-04-14,Scheduled service,"15,000 km service",131613,650.3,349.02,External
+WO00114,FL-056,2026-04-13,2026-04-15,Unplanned repair,DPF clean and EGR valve - high fuel use,483697,2081.57,972.26,Internal workshop
+WO00115,FL-002,2026-04-14,2026-04-14,Tyres,Tyre replacement,11853,1152.22,508.45,External
+WO00116,FL-015,2026-04-14,2026-04-15,Scheduled service,"15,000 km service",194657,485.75,304.37,Internal workshop
+WO00117,FL-083,2026-04-14,2026-04-15,Scheduled service,"20,000 km service",58392,1723.76,1348.15,Internal workshop
+WO00118,FL-118,2026-04-16,2026-04-20,Unplanned repair,Suspension bushes,124562,2508.21,1415.34,External
+WO00119,FL-027,2026-04-16,2026-04-17,Scheduled service,"20,000 km service",11433,875.6,534.29,Internal workshop
+WO00120,FL-030,2026-04-16,2026-04-17,Scheduled service,"25,000 km service",302972,2003.14,1159.83,Internal workshop
+WO00121,FL-064,2026-04-17,2026-04-18,Scheduled service,"15,000 km service",86344,512.7,310.75,Internal workshop
+WO00122,FL-005,2026-04-20,2026-04-21,Scheduled service,"15,000 km service",99505,343.29,317.41,Internal workshop
+WO00123,FL-009,2026-04-20,2026-04-21,Scheduled service,"15,000 km service",52592,450.44,212.04,Internal workshop
+WO00124,FL-034,2026-04-22,2026-04-25,Unplanned repair,Clutch,162540,2516.99,1745.85,Internal workshop
+WO00125,FL-035,2026-04-22,2026-04-24,Breakdown,Roadside breakdown - alternator,186371,1645.59,1424.91,External
+WO00126,FL-075,2026-04-23,2026-04-26,Unplanned repair,Body damage repair,127651,1519.64,1169.24,Internal workshop
+WO00127,FL-037,2026-04-24,2026-04-27,Unplanned repair,Cooling system leak,147834,759.75,677.08,Internal workshop
+WO00128,FL-019,2026-04-27,2026-04-28,Scheduled service,"15,000 km service",73522,570.38,320.23,Internal workshop
+WO00129,FL-036,2026-04-27,2026-04-28,Scheduled service,"20,000 km service",198180,1625.51,900.55,Internal workshop
+WO00130,FL-041,2026-04-27,2026-04-28,Scheduled service,"15,000 km service",43472,302.29,327.02,Internal workshop
+WO00131,FL-058,2026-04-27,2026-04-28,Scheduled service,"25,000 km service",131595,2014.56,1113.12,Internal workshop
+WO00132,FL-062,2026-04-27,2026-04-28,Scheduled service,"20,000 km service",88614,1444.15,800.17,Internal workshop
+WO00133,FL-048,2026-04-28,2026-04-29,Unplanned repair,Wheel bearing,74978,426.81,289.82,Internal workshop
+WO00134,FL-084,2026-04-29,2026-04-30,Scheduled service,"20,000 km service",208862,932.32,868.2,Internal workshop
+WO00135,FL-045,2026-04-30,2026-05-04,Unplanned repair,Cooling system leak,12645,501.32,601.1,Internal workshop
+WO00136,FL-080,2026-04-30,2026-05-05,Unplanned repair,Clutch,217733,5834.35,5714.84,Internal workshop
+WO00137,FL-060,2026-04-30,2026-05-01,Scheduled service,"20,000 km service",161892,2549.29,1213.8,Internal workshop
+WO00138,FL-086,2026-04-30,2026-05-01,Scheduled service,"15,000 km service",51518,506.55,321.49,Internal workshop
+WO00139,FL-035,2026-05-05,2026-05-06,Scheduled service,"20,000 km service",186472,1798.99,1429.96,Internal workshop
+WO00140,FL-050,2026-05-05,2026-05-06,Scheduled service,"15,000 km service",146907,340.57,362.27,Internal workshop
+WO00141,FL-091,2026-05-06,2026-05-06,Tyres,Tyre replacement,52748,780.84,802.05,External
+WO00142,FL-030,2026-05-08,2026-05-16,Breakdown,Roadside breakdown - hydraulic hose,304689,1294.59,555.76,External
+WO00143,FL-060,2026-05-08,2026-05-12,Breakdown,Roadside breakdown - suspension bushes,162096,1889.4,1443.83,External
+WO00144,FL-063,2026-05-09,2026-05-12,Unplanned repair,Body damage repair,128845,720.65,396.89,Internal workshop
+WO00145,FL-025,2026-05-11,2026-05-12,Scheduled service,"20,000 km service",187384,1310.55,644.01,Internal workshop
+WO00146,FL-094,2026-05-11,2026-05-12,Scheduled service,"15,000 km service",45545,440.04,316.74,Internal workshop
+WO00147,FL-097,2026-05-11,2026-05-12,Scheduled service,"20,000 km service",40062,935.99,556.16,Internal workshop
+WO00148,FL-109,2026-05-11,2026-05-12,Scheduled service,"15,000 km service",45749,498.79,305.91,External
+WO00149,FL-112,2026-05-11,2026-05-12,Scheduled service,"15,000 km service",100923,654.76,295.11,External
+WO00150,FL-042,2026-05-21,2026-05-22,Scheduled service,"15,000 km service",37984,343.94,265.68,Internal workshop
+WO00151,FL-069,2026-05-22,2026-05-22,Tyres,Tyre replacement,169183,825.98,555.97,External
+WO00152,FL-031,2026-05-25,2026-05-30,Unplanned repair,Hydraulic hose,382528,8496.74,6719.31,Internal workshop
+WO00153,FL-022,2026-05-26,2026-05-27,Scheduled service,"20,000 km service",158244,876.56,1042.87,Internal workshop
+WO00154,FL-059,2026-05-27,2026-05-31,Unplanned repair,Cooling system leak,181232,1462.99,1095.52,Internal workshop
+WO00155,FL-079,2026-05-27,2026-05-29,Unplanned repair,Suspension bushes,109926,1907.68,2256.24,Internal workshop
+WO00156,FL-066,2026-05-27,2026-05-28,Scheduled service,"15,000 km service",221095,512.4,310.05,Internal workshop
+WO00157,FL-076,2026-06-01,2026-06-02,Scheduled service,"20,000 km service",185605,802.91,917.0,Internal workshop
+WO00158,FL-081,2026-06-01,2026-06-02,Scheduled service,"25,000 km service",94543,2178.9,1501.46,Internal workshop
+WO00159,FL-108,2026-06-01,2026-06-02,Scheduled service,"15,000 km service",196100,527.6,233.79,External
+WO00160,FL-031,2026-06-02,2026-06-03,Unplanned repair,Hydraulic hose,382999,3807.64,3225.41,Internal workshop
+WO00161,FL-071,2026-06-02,2026-06-03,Scheduled service,"15,000 km service",212944,618.6,289.68,Internal workshop
+WO00162,FL-073,2026-06-02,2026-06-03,Scheduled service,"15,000 km service",13312,380.58,219.8,Internal workshop
+WO00163,FL-104,2026-06-02,2026-06-03,Scheduled service,"20,000 km service",134161,1102.23,713.22,Internal workshop
+WO00164,FL-031,2026-06-03,2026-06-04,Scheduled service,"25,000 km service",383186,2937.13,1466.36,Internal workshop
+WO00165,FL-033,2026-06-03,2026-06-04,Scheduled service,"25,000 km service",578132,2533.48,2622.26,Internal workshop
+WO00166,FL-098,2026-06-05,2026-06-06,Scheduled service,"20,000 km service",205768,1019.9,773.13,Internal workshop
+WO00167,FL-011,2026-06-08,2026-06-09,Scheduled service,"15,000 km service",16194,347.73,350.08,Internal workshop
+WO00168,FL-044,2026-06-11,2026-06-12,Scheduled service,"15,000 km service",32642,381.21,378.57,Internal workshop
+WO00169,FL-042,2026-06-22,2026-06-26,Breakdown,Roadside breakdown - alternator,40126,420.21,410.93,External
+WO00170,FL-025,2026-06-22,2026-06-24,Unplanned repair,Injector replacement - high fuel use reported,190108,1484.06,1535.71,Internal workshop
+WO00171,FL-100,2026-06-23,2026-06-25,Unplanned repair,Tipper hoist ram seal,355931,4657.61,3995.37,Internal workshop
+WO00172,FL-041,2026-06-24,2026-06-28,Unplanned repair,Air conditioning,49135,746.41,625.86,Internal workshop
+WO00173,FL-028,2026-06-29,2026-06-30,Scheduled service,"25,000 km service",81571,2232.24,1265.37,Internal workshop
+WO00174,FL-122,2026-07-02,2026-07-03,Scheduled service,"20,000 km service",85930,819.36,763.41,External
+WO00175,FL-021,2026-07-08,2026-07-10,Unplanned repair,Starter motor,98880,3284.18,2967.43,Internal workshop
+WO00175-CR,FL-021,2026-07-08,2026-07-10,Unplanned repair,Credit note - warranty claim,98880,-3284.18,0.0,Internal workshop
+WO00176,FL-050,2026-07-09,2026-07-14,Unplanned repair,Starter motor,150213,195.95,103.93,Internal workshop
+WO00177,FL-074,2026-07-09,2026-07-10,Scheduled service,"15,000 km service",47993,317.54,263.91,Internal workshop
+WO00178,FL-093,2026-07-13,2026-07-13,Tyres,Tyre replacement,108161,740.28,569.15,External
+WO00179,FL-118,2026-07-13,2026-07-14,Scheduled service,"25,000 km service",138215,1907.7,1545.33,External
+WO00180,FL-028,2026-07-15,2026-07-15,Tyres,Tyre replacement,83902,4792.0,3283.31,External
+WO00181,FL-029,2026-07-16,2026-07-17,Unplanned repair,Cooling system leak,80767,2418.6,1439.86,Internal workshop
+WO00182,FL-028,2026-07-17,2026-07-18,Unplanned repair,Electrical fault,84200,3722.62,4365.74,Internal workshop
+WO00183,FL-002,2026-07-17,2026-07-18,Scheduled service,"15,000 km service",19339,488.2,287.65,Internal workshop
+WO00184,FL-037,2026-07-20,2026-07-21,Scheduled service,"20,000 km service",154538,1402.74,1190.76,Internal workshop
+WO00185,FL-046,2026-07-20,2026-07-21,Scheduled service,"15,000 km service",41172,487.83,376.09,Internal workshop
+WO00186,FL-051,2026-07-20,2026-07-21,Scheduled service,"20,000 km service",167978,1046.7,492.59,Internal workshop
+WO00187,FL-077,2026-07-20,2026-07-21,Scheduled service,"20,000 km service",192140,1069.05,850.41,Internal workshop
+WO00188,FL-039,2026-07-21,2026-07-26,Unplanned repair,Electrical fault,103003,213.85,163.27,Internal workshop
+WO00189,FL-107,2026-07-21,2026-07-26,Breakdown,Roadside breakdown - brake pads and rotors,98951,785.05,673.07,External
+WO00190,FL-051,2026-07-22,2026-07-29,Breakdown,Roadside breakdown - clutch,168199,1386.44,1096.04,External
+WO00191,FL-101,2026-07-23,2026-07-24,Scheduled service,"25,000 km service",85477,2082.58,950.63,Internal workshop
+WO00192,FL-057,2026-07-27,2026-07-28,Scheduled service,"25,000 km service",36194,1972.41,1683.34,Internal workshop
+WO00193,FL-070,2026-07-27,2026-07-27,Tyres,Tyre replacement,103079,596.58,728.07,External
+WO00194,FL-099,2026-07-27,2026-07-28,Scheduled service,"20,000 km service",20283,881.43,684.52,Internal workshop
+WO00195,FL-120,2026-07-29,2026-08-01,Unplanned repair,Tipper hoist ram seal,725464,8235.1,5358.33,External
+WO00196,FL-010,2026-07-30,2026-07-31,Scheduled service,"15,000 km service",99791,467.27,220.4,Internal workshop
+WO00197,FL-080,2026-07-31,2026-08-01,Scheduled service,"25,000 km service",228210,2048.67,1635.81,Internal workshop
+WO00198,FL-115,2026-07-31,2026-07-31,Tyres,Tyre replacement,17820,1500.4,807.39,External
+WO00199,FL-029,2026-08-02,2026-08-04,Unplanned repair,Brake pads and rotors,83888,2568.55,2399.87,Internal workshop
+WO00200,FL-024,2026-08-03,2026-08-08,Unplanned repair,Wheel bearing,154544,174.91,182.8,Internal workshop
+WO00201,FL-029,2026-08-04,2026-08-05,Scheduled service,"25,000 km service",84025,2166.28,1714.73,Internal workshop
+WO00202,FL-042,2026-08-05,2026-08-05,Tyres,Tyre replacement,43449,915.02,710.75,External
+WO00203,FL-118,2026-08-05,2026-08-05,Tyres,Tyre replacement,142395,3600.95,2893.22,External
+WO00204,FL-048,2026-08-07,2026-08-09,Unplanned repair,Air conditioning,82366,276.64,294.23,Internal workshop
+WO00205,FL-097,2026-08-07,2026-08-10,Unplanned repair,Electrical fault,45524,384.73,223.79,Internal workshop
+WO00206,FL-093,2026-08-07,2026-08-08,Scheduled service,"15,000 km service",110264,463.66,347.29,Internal workshop
+WO00207,FL-030,2026-08-10,2026-08-13,Unplanned repair,Electrical fault,316538,1653.71,988.47,Internal workshop
+WO00208,FL-054,2026-08-10,2026-08-13,Unplanned repair,Wheel bearing,184126,546.75,307.93,Internal workshop
+WO00209,FL-024,2026-08-10,2026-08-11,Scheduled service,"20,000 km service",154659,862.64,576.24,Internal workshop
+WO00210,FL-008,2026-08-11,2026-08-13,Unplanned repair,Electrical fault,144706,1618.69,1762.39,Internal workshop
+WO00210-CR,FL-008,2026-08-11,2026-08-13,Unplanned repair,Credit note - warranty claim,144706,-1618.69,0.0,Internal workshop
+WO00211,FL-012,2026-08-11,2026-08-12,Scheduled service,"15,000 km service",182137,530.06,393.35,Internal workshop
+WO00212,FL-044,2026-08-11,2026-08-11,Tyres,Tyre replacement,36979,785.0,570.37,External
+WO00213,FL-024,2026-08-13,2026-08-16,Unplanned repair,Tipper hoist ram seal,154889,2026.05,2109.14,Internal workshop
+WO00214,FL-079,2026-08-13,2026-08-13,Tyres,Tyre replacement,122871,2989.75,3526.97,External
+WO00215,FL-043,2026-08-14,2026-08-15,Scheduled service,"15,000 km service",190540,410.42,420.93,Internal workshop
+WO00216,FL-030,2026-08-17,2026-08-20,Unplanned repair,Tipper hoist ram seal,316952,6075.45,5511.98,Internal workshop
+WO00217,FL-021,2026-08-17,2026-08-18,Scheduled service,"20,000 km service",100929,1149.61,565.93,Internal workshop
+WO00218,FL-079,2026-08-17,2026-08-18,Scheduled service,"25,000 km service",123134,1697.06,1724.68,Internal workshop
+WO00219,FL-106,2026-08-17,2026-08-18,Scheduled service,"15,000 km service",74996,545.91,329.77,External
+WO00220,FL-041,2026-08-18,2026-08-18,Tyres,Tyre replacement,53788,1139.88,578.64,External
+WO00221,FL-059,2026-08-19,2026-08-23,Unplanned repair,Cooling system leak,184435,2656.55,2769.19,Internal workshop
+WO00222,FL-069,2026-08-19,2026-08-20,Scheduled service,"15,000 km service",176434,451.55,235.34,Internal workshop
+WO00223,FL-003,2026-08-20,2026-08-21,Scheduled service,"15,000 km service",153044,560.83,291.46,Internal workshop
+WO00224,FL-068,2026-08-20,2026-08-21,Scheduled service,"15,000 km service",142436,542.34,413.12,Internal workshop
+WO00225,FL-006,2026-08-21,2026-08-22,Scheduled service,"15,000 km service",213037,512.55,392.42,Internal workshop
+WO00226,FL-037,2026-08-22,2026-08-23,Unplanned repair,Body damage repair,157745,425.04,476.75,Internal workshop
+WO00227,FL-056,2026-08-24,2026-08-25,Scheduled service,"25,000 km service",504686,3193.75,1549.52,Internal workshop
+WO00228,FL-065,2026-08-24,2026-08-24,Tyres,Tyre replacement,176563,903.45,760.01,External
+WO00229,FL-091,2026-08-24,2026-08-25,Scheduled service,"15,000 km service",62302,399.96,205.16,Internal workshop
+WO00230,FL-120,2026-08-24,2026-08-25,Scheduled service,"25,000 km service",728187,2615.87,2724.32,External
+WO00231,FL-048,2026-08-25,2026-08-26,Scheduled service,"15,000 km service",83407,472.64,373.62,Internal workshop
+WO00232,FL-049,2026-08-25,2026-08-26,Scheduled service,"15,000 km service",47526,459.2,361.24,Internal workshop
+WO00233,FL-005,2026-08-26,2026-08-27,Unplanned repair,Starter motor,110248,263.98,232.18,Internal workshop
+WO00234,FL-007,2026-08-27,2026-08-28,Scheduled service,"15,000 km service",5073,316.12,366.1,Internal workshop
+WO00235,FL-063,2026-08-27,2026-08-28,Scheduled service,"15,000 km service",139883,437.7,216.54,Internal workshop
+WO00236,FL-065,2026-08-27,2026-08-28,Scheduled service,"15,000 km service",177056,470.72,540.89,Internal workshop
+WO00237,FL-095,2026-08-27,2026-08-27,Tyres,Tyre replacement,115367,851.86,512.81,External
+WO00238,FL-020,2026-08-28,2026-08-29,Scheduled service,"15,000 km service",123392,385.6,310.64,Internal workshop
+WO00239,FL-121,2026-08-28,2026-08-29,Scheduled service,"20,000 km service",196713,2343.44,1726.76,External
+WO00240,FL-023,2026-08-31,2026-09-01,Scheduled service,"20,000 km service",164878,869.35,835.93,Internal workshop
+WO00241,FL-113,2026-08-31,2026-09-01,Scheduled service,"15,000 km service",162052,571.21,379.4,External
+WO00242,FL-045,2026-09-01,2026-09-02,Scheduled service,"15,000 km service",24289,340.35,223.65,Internal workshop
+WO00243,FL-004,2026-09-02,2026-09-03,Scheduled service,"15,000 km service",162983,554.67,287.81,Internal workshop
+WO00244,FL-085,2026-09-02,2026-09-03,Scheduled service,"20,000 km service",23501,1153.05,618.42,Internal workshop
+WO00245,FL-101,2026-09-03,2026-09-03,Tyres,Tyre replacement,91396,3896.62,3794.09,External
+WO00246,FL-010,2026-09-04,2026-09-05,Unplanned repair,Wheel bearing,103265,367.75,319.89,Internal workshop
+WO00247,FL-117,2026-09-04,2026-09-05,Scheduled service,"20,000 km service",138732,733.01,867.82,External
+WO00248,FL-059,2026-09-07,2026-09-08,Scheduled service,"20,000 km service",185330,2395.12,1034.57,Internal workshop
+WO00249,FL-114,2026-09-07,2026-09-08,Scheduled service,"15,000 km service",82616,392.64,269.77,External
+WO00250,FL-116,2026-09-07,2026-09-08,Scheduled service,"20,000 km service",102131,888.02,781.58,External
+WO00251,FL-046,2026-09-08,2026-09-08,Tyres,Tyre replacement,45563,810.12,871.64,External
+WO00252,FL-068,2026-09-08,2026-09-08,Tyres,Tyre replacement,144196,820.87,639.82,External
+WO00253,FL-047,2026-09-10,2026-09-11,Scheduled service,"15,000 km service",65736,345.21,255.96,Internal workshop
+WO00254,FL-120,2026-09-14,2026-09-17,Unplanned repair,Wheel bearing,731626,707.96,827.54,External
+WO00255,FL-026,2026-09-14,2026-09-15,Scheduled service,"20,000 km service",178542,773.69,902.59,Internal workshop
+WO00256,FL-055,2026-09-14,2026-09-15,Scheduled service,"25,000 km service",443426,2602.57,1759.61,Internal workshop
+WO00257,FL-087,2026-09-14,2026-09-15,Scheduled service,"15,000 km service",74661,390.54,369.08,Internal workshop
+WO00258,FL-088,2026-09-14,2026-09-15,Scheduled service,"15,000 km service",171567,330.55,398.33,Internal workshop
+WO00259,FL-110,2026-09-14,2026-09-15,Scheduled service,"15,000 km service",175589,460.0,231.19,External
+WO00260,FL-119,2026-09-14,2026-09-15,Scheduled service,"25,000 km service",582450,2668.55,1974.24,External
+WO00261,FL-075,2026-09-16,2026-09-17,Scheduled service,"20,000 km service",137917,959.71,841.54,Internal workshop
+WO00262,FL-032,2026-09-17,2026-09-18,Scheduled service,"25,000 km service",326767,2724.43,1736.61,Internal workshop
+WO00263,FL-038,2026-09-21,2026-09-22,Scheduled service,"20,000 km service",323602,1660.68,1120.59,Internal workshop
+WO00264,FL-070,2026-09-21,2026-09-22,Scheduled service,"15,000 km service",105883,321.4,293.31,Internal workshop
+WO00265,FL-095,2026-09-21,2026-09-22,Scheduled service,"15,000 km service",117411,542.12,382.12,Internal workshop
+WO00266,FL-056,2026-09-22,2026-09-25,Unplanned repair,Hydraulic hose,510189,1581.41,772.36,Internal workshop
+WO00267,FL-001,2026-09-22,2026-09-23,Scheduled service,"15,000 km service",100897,351.76,398.67,Internal workshop
+WO00268,FL-014,2026-09-22,2026-09-22,Tyres,Tyre replacement,50503,723.37,730.63,External
+WO00269,FL-090,2026-09-22,2026-09-23,Scheduled service,"15,000 km service",221737,467.55,327.74,Internal workshop
+WO00270,FL-100,2026-09-22,2026-09-23,Scheduled service,"25,000 km service",364790,1767.38,2042.33,Internal workshop
+WO00271,FL-091,2026-09-23,2026-09-24,Unplanned repair,Starter motor,64882,713.24,439.61,Internal workshop
+WO00272,FL-105,2026-09-23,2026-09-24,Scheduled service,"15,000 km service",176221,558.94,242.2,External
+WO00273,FL-081,2026-09-24,2026-09-24,Tyres,Tyre replacement,107778,3734.86,3142.67,External
+WO00274,FL-081,2026-09-25,2026-09-30,Unplanned repair,Suspension bushes,108124,2235.53,2019.7,Internal workshop
+WO00275,FL-013,2026-09-25,2026-09-26,Scheduled service,"15,000 km service",162075,496.6,426.66,Internal workshop
+WO00276,FL-072,2026-09-25,2026-09-26,Scheduled service,"15,000 km service",80241,580.51,287.79,Internal workshop
+WO00277,FL-089,2026-09-28,2026-09-29,Scheduled service,"15,000 km service",79006,323.19,301.82,Internal workshop
+WO00278,FL-040,2026-09-29,2026-09-30,Scheduled service,"15,000 km service",66784,486.71,335.51,Internal workshop
+WO00279,FL-054,2026-09-29,2026-09-29,Tyres,Tyre replacement,188114,1509.71,881.84,External
+WO00280,FL-061,2026-09-29,2026-09-30,Scheduled service,"20,000 km service",113039,1067.44,1091.26,Internal workshop
+WO00281,FL-039,2026-09-30,2026-09-30,Tyres,Tyre replacement,107670,705.83,795.97,External
+WO00282,FL-067,2026-09-30,2026-10-01,Scheduled service,"15,000 km service",154993,629.35,335.77,Internal workshop
+WO00283,FL-096,2026-09-30,2026-10-01,Scheduled service,"20,000 km service",12895,629.16,484.07,Internal workshop
+WO00284,FL-052,2026-10-01,2026-10-02,Scheduled service,"20,000 km service",28988,888.79,716.79,Internal workshop
+WO00285,FL-108,2026-10-01,2026-10-01,Tyres,Tyre replacement,202322,699.12,629.09,External
+WO00286,FL-053,2026-10-02,2026-10-03,Scheduled service,"20,000 km service",190837,853.21,519.47,Internal workshop
+WO00287,FL-005,2026-10-06,2026-10-06,Tyres,Tyre replacement,113247,715.93,815.75,External
+WO00288,FL-008,2026-10-06,2026-10-07,Scheduled service,"15,000 km service",147843,706.11,319.83,Internal workshop
+WO00289,FL-016,2026-10-06,2026-10-07,Scheduled service,"15,000 km service",9599,411.67,379.78,Internal workshop
+WO00290,FL-034,2026-10-06,2026-10-07,Scheduled service,"20,000 km service",170256,1728.77,1909.01,Internal workshop
+WO00291,FL-082,2026-10-06,2026-10-07,Scheduled service,"20,000 km service",80024,1194.04,1117.05,Internal workshop
+WO00292,FL-078,2026-10-08,2026-10-09,Scheduled service,"20,000 km service",125896,747.7,813.34,Internal workshop
+WO00293,FL-018,2026-10-09,2026-10-10,Scheduled service,"15,000 km service",147920,353.78,424.27,Internal workshop
+WO00294,FL-103,2026-10-09,2026-10-10,Scheduled service,"20,000 km service",146212,907.58,1014.26,Internal workshop
+WO00295,FL-082,2026-10-11,2026-10-14,Unplanned repair,Clutch,80407,2270.24,2145.53,Internal workshop
+WO00296,FL-093,2026-10-12,2026-10-17,Unplanned repair,Hydraulic hose,116244,811.71,884.01,Internal workshop
+WO00297,FL-054,2026-10-12,2026-10-13,Scheduled service,"20,000 km service",189031,887.94,397.57,Internal workshop
+WO00298,FL-017,2026-10-13,2026-10-14,Scheduled service,"15,000 km service",124334,593.64,332.09,Internal workshop
+WO00299,FL-021,2026-10-15,2026-10-18,Unplanned repair,Starter motor,102828,1833.47,857.68,Internal workshop
+WO00300,FL-092,2026-10-15,2026-10-16,Scheduled service,"15,000 km service",148856,507.01,356.47,Internal workshop
+WO00301,FL-041,2026-10-16,2026-10-17,Scheduled service,"15,000 km service",58550,369.18,213.41,Internal workshop
+WO00302,FL-014,2026-10-19,2026-10-20,Scheduled service,"15,000 km service",52172,468.19,266.09,Internal workshop
+WO00303,FL-030,2026-10-19,2026-10-20,Scheduled service,"25,000 km service",325678,1871.52,1735.9,Internal workshop
+WO00304,FL-064,2026-10-19,2026-10-20,Scheduled service,"15,000 km service",89377,441.19,322.5,Internal workshop
+WO00305,FL-083,2026-10-19,2026-10-20,Scheduled service,"20,000 km service",66070,1390.82,1446.34,Internal workshop
+WO00306,FL-055,2026-10-20,2026-10-25,Unplanned repair,Starter motor,445745,357.87,422.48,Internal workshop
+WO00307,FL-009,2026-10-21,2026-10-22,Scheduled service,"15,000 km service",58416,346.2,347.1,Internal workshop
+WO00308,FL-097,2026-10-21,2026-10-21,Tyres,Tyre replacement,49867,1415.45,988.32,External
+WO00309,FL-062,2026-10-22,2026-10-22,Tyres,Tyre replacement,103488,1567.91,1279.38,External
+WO00310,FL-078,2026-10-23,2026-10-23,Tyres,Tyre replacement,126359,1406.88,963.13,External
+WO00311,FL-102,2026-10-23,2026-10-24,Scheduled service,"20,000 km service",13616,981.77,1055.86,Internal workshop
+WO00312,FL-110,2026-10-23,2026-10-23,Tyres,Tyre replacement,179109,858.03,490.24,External
+WO00313,FL-005,2026-10-26,2026-10-27,Scheduled service,"15,000 km service",115653,434.93,410.34,Internal workshop
+WO00314,FL-015,2026-10-26,2026-10-27,Scheduled service,"15,000 km service",200970,399.81,393.47,Internal workshop
+WO00315,FL-039,2026-10-26,2026-10-27,Scheduled service,"15,000 km service",109744,440.55,499.51,Internal workshop
+WO00316,FL-057,2026-10-26,2026-10-26,Tyres,Tyre replacement,50684,3844.13,2901.22,External
+WO00317,FL-019,2026-10-27,2026-10-28,Scheduled service,"15,000 km service",73522,482.85,462.34,Internal workshop
+WO00318,FL-058,2026-10-27,2026-10-27,Tyres,Tyre replacement,150252,3543.09,3235.78,External
+WO00319,FL-036,2026-10-28,2026-10-29,Scheduled service,"20,000 km service",210314,1560.5,972.24,Internal workshop
+WO00320,FL-107,2026-10-28,2026-10-29,Scheduled service,"15,000 km service",102083,448.73,368.48,External
+WO00321,FL-045,2026-10-29,2026-11-03,Unplanned repair,Alternator,28893,411.11,245.53,Internal workshop
+WO00322,FL-109,2026-10-29,2026-10-30,Scheduled service,"15,000 km service",60916,339.62,287.72,External
+WO00323,FL-051,2026-10-30,2026-10-30,Tyres,Tyre replacement,174862,1097.76,1224.03,External
+WO00324,FL-060,2026-10-30,2026-10-31,Scheduled service,"20,000 km service",171022,1556.9,1050.92,Internal workshop
+WO00325,FL-085,2026-10-30,2026-10-30,Tyres,Tyre replacement,29152,1831.4,1330.2,External
+WO00326,FL-109,2026-10-30,2026-10-30,Tyres,Tyre replacement,61125,795.61,914.73,External
+WO00327,FL-111,2026-10-30,2026-10-31,Scheduled service,"15,000 km service",144576,529.61,334.98,External
+WO00328,FL-053,2026-11-02,2026-11-03,Unplanned repair,Air conditioning,192242,2085.54,1732.45,Internal workshop
+WO00329,FL-013,2026-11-02,2026-11-02,Tyres,Tyre replacement,164990,882.42,618.53,External
+WO00330,FL-027,2026-11-02,2026-11-03,Scheduled service,"20,000 km service",26844,640.75,429.57,Internal workshop
+WO00331,FL-115,2026-11-03,2026-11-04,Scheduled service,"20,000 km service",25081,917.8,504.25,External
+WO00332,FL-045,2026-11-04,2026-11-04,Tyres,Tyre replacement,29256,846.69,849.96,External
+WO00333,FL-011,2026-11-05,2026-11-06,Scheduled service,"15,000 km service",31369,284.31,340.84,Internal workshop
+WO00334,FL-035,2026-11-05,2026-11-06,Scheduled service,"20,000 km service",193035,1510.55,1222.82,Internal workshop
+WO00335,FL-062,2026-11-05,2026-11-06,Scheduled service,"20,000 km service",104488,826.05,777.98,Internal workshop
+WO00336,FL-050,2026-11-06,2026-11-07,Scheduled service,"15,000 km service",156575,503.23,482.37,Internal workshop
+WO00337,FL-084,2026-11-06,2026-11-07,Scheduled service,"20,000 km service",216551,846.47,1023.16,Internal workshop
+WO00338,FL-028,2026-11-11,2026-11-15,Unplanned repair,Cooling system leak,105148,4772.96,2063.45,Internal workshop
+WO00339,FL-120,2026-11-11,2026-11-11,Tyres,Tyre replacement,739252,4964.07,2428.77,External
+WO00340,FL-057,2026-11-12,2026-11-14,Breakdown,Roadside breakdown - clutch,53965,2393.68,2638.41,External
+WO00341,FL-029,2026-11-12,2026-11-12,Tyres,Tyre replacement,100606,3560.53,2655.82,External
+WO00342,FL-032,2026-11-12,2026-11-12,Tyres,Tyre replacement,336579,3746.01,2618.93,External
+WO00343,FL-086,2026-11-12,2026-11-13,Scheduled service,"15,000 km service",51518,487.28,447.76,Internal workshop
+WO00344,FL-097,2026-11-12,2026-11-13,Scheduled service,"20,000 km service",51998,682.8,711.8,Internal workshop
+WO00345,FL-074,2026-11-16,2026-11-21,Unplanned repair,Hydraulic hose,60319,941.61,562.92,Internal workshop
+WO00346,FL-058,2026-11-17,2026-11-18,Scheduled service,"25,000 km service",151732,1909.18,1946.97,Internal workshop
+WO00347,FL-035,2026-11-18,2026-11-23,Unplanned repair,Hydraulic hose,193690,3478.49,3489.43,Internal workshop
+WO00348,FL-097,2026-11-18,2026-11-22,Unplanned repair,Suspension bushes,52381,1599.31,754.02,Internal workshop
+WO00349,FL-034,2026-11-19,2026-11-24,Unplanned repair,Hydraulic hose,172113,4246.32,4199.27,Internal workshop
+WO00350,FL-122,2026-11-19,2026-11-21,Unplanned repair,Wheel bearing,95602,297.47,217.8,External
+WO00351,FL-112,2026-11-20,2026-11-21,Scheduled service,"15,000 km service",108474,392.27,320.94,External
+WO00352,FL-025,2026-11-23,2026-11-24,Scheduled service,"20,000 km service",200422,951.83,756.81,Internal workshop
+WO00353,FL-028,2026-11-23,2026-11-24,Scheduled service,"25,000 km service",106788,1584.35,1226.66,Internal workshop
+WO00354,FL-042,2026-11-23,2026-11-24,Scheduled service,"15,000 km service",51525,317.88,358.96,Internal workshop
+WO00355,FL-094,2026-11-23,2026-11-24,Scheduled service,"15,000 km service",64027,468.16,322.66,Internal workshop
+WO00356,FL-053,2026-11-25,2026-11-30,Unplanned repair,Clutch,193873,796.07,370.51,Internal workshop
+WO00357,FL-058,2026-11-27,,Breakdown,Roadside breakdown - hydraulic hose,153089,2091.69,1301.86,External
+WO00358,FL-066,2026-11-27,2026-11-28,Scheduled service,"15,000 km service",225333,485.1,314.62,Internal workshop
+WO00359,FL-091,2026-11-29,,Unplanned repair,Wheel bearing,70918,809.21,434.35,Internal workshop
+WO00360,FL-073,2026-11-30,,Scheduled service,"15,000 km service",29000,448.07,357.02,Internal workshop
+WO00361,FL-096,2026-11-30,2026-11-30,Tyres,Tyre replacement,15978,1429.34,1161.44,External
+WO00362,FL-118,2026-11-30,,Scheduled service,"25,000 km service",165337,1289.69,1566.87,External

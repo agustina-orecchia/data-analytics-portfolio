@@ -1,0 +1,295 @@
+{
+  "avg_diesel_price": 1.962,
+  "totals": {
+    "fuel_spend": 1416629,
+    "fuel_litres": 721974,
+    "maintenance_spend": 826853,
+    "holding_cost": 2806000,
+    "km": 2661052,
+    "vehicles": 122,
+    "total_cost_of_ownership": 5049481
+  },
+  "rightsizing": {
+    "fleet_median_utilisation": 0.683,
+    "surplus_vehicles": 7,
+    "surplus_by_group": [
+      {
+        "home_depot": "BNE",
+        "vehicle_class": "UTE",
+        "owned": 20,
+        "needed": 15,
+        "surplus": 5
+      },
+      {
+        "home_depot": "IPS",
+        "vehicle_class": "UTE",
+        "owned": 12,
+        "needed": 11,
+        "surplus": 1
+      },
+      {
+        "home_depot": "SCS",
+        "vehicle_class": "UTE",
+        "owned": 10,
+        "needed": 9,
+        "surplus": 1
+      }
+    ],
+    "annual_holding_saving": 87500,
+    "one_off_resale": 151900,
+    "groups_at_capacity": 23,
+    "peak_only_vehicles": 8,
+    "hire_switch_vehicles": [
+      "FL-033",
+      "FL-055",
+      "FL-052",
+      "FL-098",
+      "FL-022",
+      "FL-116",
+      "FL-038",
+      "FL-076"
+    ],
+    "hire_switch_saving": 76921,
+    "device_offline_vehicles": [
+      "FL-020",
+      "FL-069"
+    ]
+  },
+  "fuel": {
+    "transactions": 5771,
+    "flagged_txns": 97,
+    "flagged_amount": 26699,
+    "flagged_cards": 46,
+    "high_priority_cards": [
+      "FL-033",
+      "FL-081",
+      "FL-012",
+      "FL-047",
+      "FL-095",
+      "FL-024",
+      "FL-003",
+      "FL-066"
+    ],
+    "high_priority_amount": 14807,
+    "high_priority_share": 0.555,
+    "low_priority_cards": 34,
+    "vehicles_card_above_engine_5pct": [
+      "FL-003",
+      "FL-033",
+      "FL-047",
+      "FL-012",
+      "FL-066",
+      "FL-024",
+      "FL-095",
+      "FL-081"
+    ],
+    "fleet_card_vs_engine": -0.0195,
+    "duplicates_removed": 31,
+    "duplicates_amount": 7935
+  },
+  "faults": {
+    "alerts": [
+      "FL-025",
+      "FL-041",
+      "FL-093"
+    ],
+    "open": [
+      "FL-041",
+      "FL-093"
+    ],
+    "excess_cost_to_date": 1317,
+    "open_annualised_cost": 2503,
+    "detail": [
+      {
+        "vehicle_id": "FL-025",
+        "class_label": "Light tipper truck",
+        "depot": "BNE",
+        "baseline_l100": "18.3",
+        "recent_l100": "21.3",
+        "uplift": "0.163",
+        "high_since": "2026-03-30",
+        "alert_week": "2026-04-20",
+        "repaired": "2026-06-22",
+        "weeks_running_high": "10",
+        "excess_litres": "161",
+        "excess_cost": "315",
+        "annualised_cost_if_unfixed": "1513"
+      },
+      {
+        "vehicle_id": "FL-041",
+        "class_label": "Dual-cab ute",
+        "depot": "IPS",
+        "baseline_l100": "11.7",
+        "recent_l100": "13.5",
+        "uplift": "0.153",
+        "high_since": "2026-06-01",
+        "alert_week": "2026-06-22",
+        "repaired": "Not yet",
+        "weeks_running_high": "26",
+        "excess_litres": "265",
+        "excess_cost": "520",
+        "annualised_cost_if_unfixed": "960"
+      },
+      {
+        "vehicle_id": "FL-093",
+        "class_label": "Dual-cab ute",
+        "depot": "SCS",
+        "baseline_l100": "11.7",
+        "recent_l100": "14.0",
+        "uplift": "0.201",
+        "high_since": "2026-08-10",
+        "alert_week": "2026-08-31",
+        "repaired": "Not yet",
+        "weeks_running_high": "15",
+        "excess_litres": "246",
+        "excess_cost": "482",
+        "annualised_cost_if_unfixed": "1543"
+      }
+    ]
+  },
+  "idle": {
+    "policy_cut_assumed": 0.25,
+    "policy_saving_cost": 18246,
+    "policy_saving_co2_t": 25.1,
+    "idle_share_p25": 0.167,
+    "idle_share_p75": 0.236,
+    "idle_hours": 17121,
+    "idle_share": 0.223,
+    "idle_litres": 37195,
+    "idle_cost": 72983,
+    "idle_co2_t": 100.4,
+    "saving_litres": 1455,
+    "saving_cost": 2854,
+    "saving_co2_t": 3.9
+  },
+  "drivers": {
+    "drivers_scored": 112,
+    "fleet_events_per_100km": 1.25,
+    "priority_coaching": 12,
+    "priority_share_of_events": 0.34,
+    "priority_share_of_km": 0.116,
+    "priority_share_of_speeding": 0.387,
+    "untagged_trip_share": 0.027
+  },
+  "maintenance": {
+    "planned_cost_share": 0.603,
+    "unplanned_jobs": 93,
+    "unplanned_cost": 328540,
+    "unplanned_downtime_days": 324,
+    "late_service_share_twb": 0.188,
+    "late_service_share_others": 0.094,
+    "services_due_next_30_days": 15,
+    "services_already_overdue": 4,
+    "replacement_watchlist": [
+      "FL-038",
+      "FL-008",
+      "FL-092",
+      "FL-031",
+      "FL-035",
+      "FL-034",
+      "FL-120",
+      "FL-059",
+      "FL-030",
+      "FL-066",
+      "FL-100",
+      "FL-024"
+    ],
+    "maint_per_km_by_age": [
+      {
+        "class_label": "Dual-cab ute",
+        "age_band": "0-3 yrs",
+        "vehicles": "22.0",
+        "maint_per_km": "0.114"
+      },
+      {
+        "class_label": "Dual-cab ute",
+        "age_band": "4-7 yrs",
+        "vehicles": "29.0",
+        "maint_per_km": "0.119"
+      },
+      {
+        "class_label": "Dual-cab ute",
+        "age_band": "8+ yrs",
+        "vehicles": "6.0",
+        "maint_per_km": "0.146"
+      },
+      {
+        "class_label": "Heavy tipper (6x4)",
+        "age_band": "0-3 yrs",
+        "vehicles": "6.0",
+        "maint_per_km": "0.507"
+      },
+      {
+        "class_label": "Heavy tipper (6x4)",
+        "age_band": "4-7 yrs",
+        "vehicles": "4.0",
+        "maint_per_km": "0.409"
+      },
+      {
+        "class_label": "Heavy tipper (6x4)",
+        "age_band": "8+ yrs",
+        "vehicles": "8.0",
+        "maint_per_km": "0.679"
+      },
+      {
+        "class_label": "Light tipper truck",
+        "age_band": "0-3 yrs",
+        "vehicles": "6.0",
+        "maint_per_km": "0.231"
+      },
+      {
+        "class_label": "Light tipper truck",
+        "age_band": "4-7 yrs",
+        "vehicles": "4.0",
+        "maint_per_km": "0.43"
+      },
+      {
+        "class_label": "Light tipper truck",
+        "age_band": "8+ yrs",
+        "vehicles": "12.0",
+        "maint_per_km": "0.351"
+      },
+      {
+        "class_label": "Service truck (crane body)",
+        "age_band": "0-3 yrs",
+        "vehicles": "1.0",
+        "maint_per_km": "0.223"
+      },
+      {
+        "class_label": "Service truck (crane body)",
+        "age_band": "4-7 yrs",
+        "vehicles": "6.0",
+        "maint_per_km": "0.22"
+      },
+      {
+        "class_label": "Service truck (crane body)",
+        "age_band": "8+ yrs",
+        "vehicles": "3.0",
+        "maint_per_km": "0.317"
+      },
+      {
+        "class_label": "Water cart",
+        "age_band": "0-3 yrs",
+        "vehicles": "1.0",
+        "maint_per_km": "0.575"
+      },
+      {
+        "class_label": "Water cart",
+        "age_band": "4-7 yrs",
+        "vehicles": "2.0",
+        "maint_per_km": "0.687"
+      },
+      {
+        "class_label": "Water cart",
+        "age_band": "8+ yrs",
+        "vehicles": "5.0",
+        "maint_per_km": "1.18"
+      }
+    ]
+  },
+  "opportunity": {
+    "annual_total": 199977,
+    "one_off_total": 151900,
+    "share_of_tco": 0.04
+  }
+}

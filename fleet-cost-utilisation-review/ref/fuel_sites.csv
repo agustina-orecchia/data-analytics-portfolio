@@ -1,0 +1,31 @@
+site_id,site_town,lat,lon,price_zone
+S01,Eagle Farm,-27.430,153.085,metro
+S02,Brendale,-27.322,152.985,metro
+S03,Rocklea,-27.540,153.000,metro
+S04,Capalaba,-27.530,153.195,metro
+S05,Caboolture,-27.085,152.950,metro
+S06,Loganholme,-27.680,153.190,metro
+S07,Bundamba,-27.610,152.810,metro
+S08,Springfield,-27.665,152.910,metro
+S09,Gatton,-27.555,152.275,regional
+S10,Boonah,-27.995,152.680,regional
+S11,Esk,-27.240,152.420,regional
+S12,Yatala,-27.740,153.220,metro
+S13,Nerang,-27.990,153.335,metro
+S14,Beenleigh,-27.715,153.200,metro
+S15,Coomera,-27.860,153.315,metro
+S16,Beaudesert,-27.985,152.995,regional
+S17,Kunda Park,-26.665,153.030,metro
+S18,Caloundra,-26.800,153.120,metro
+S19,Nambour,-26.630,152.960,metro
+S20,Gympie,-26.190,152.665,regional
+S21,Noosaville,-26.400,153.060,metro
+S22,Wilsonton,-27.540,151.920,regional
+S23,Oakey,-27.430,151.720,regional
+S24,Dalby,-27.180,151.265,regional
+S25,Pittsworth,-27.715,151.635,regional
+S26,Warwick,-28.215,152.035,regional
+S27,Byron Bay,-28.645,153.610,regional
+S28,Hervey Bay,-25.290,152.840,regional
+S29,Stanthorpe,-28.655,151.935,regional
+S30,Tweed Heads,-28.180,153.540,metro
