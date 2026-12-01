@@ -1,5 +1,13 @@
 year_month,lines,fleet_units,avg_fleet_age_years,passengers,revenue_ars,km_operated,avg_fare_ars,ipk,source_url
-2023-05,145,9838,5.92,120618997,4631251214.33,54024902.04,38.40,2.23,https://www.argentina.gob.ar/sites/default/files/datos_urbanos_ppt_-_05_mayo_2023.pdf
+2023-01,145,9870,6.14,93100573,2963707579.73,46774525.31,31.83,1.99,https://www.argentina.gob.ar/sites/default/files/datos_urbanos_ppt_-_01_enero_2023.pdf
+2023-02,145,9867,6.07,90019200,2914438593.83,40824253.47,32.38,2.21,https://www.argentina.gob.ar/sites/default/files/datos_urbanos_ppt_-_02_febrero_2023.pdf
+2023-03,145,9867,6.04,120462584,3998792415.96,53651022.33,33.2,2.25,https://www.argentina.gob.ar/sites/default/files/datos_urbanos_ppt_-_03_marzo_2023.pdf
+2023-05,145,9838,5.92,120618997,4631251214.33,54024902.04,38.4,2.23,https://www.argentina.gob.ar/sites/default/files/datos_urbanos_ppt_-_05_mayo_2023.pdf
+2023-09,145,9852,5.7,122670581,5843493973.27,55242863.0,47.64,2.22,https://www.argentina.gob.ar/sites/default/files/datos_urbanos_ppt_-_09._septiembre_2023.pdf
 2023-11,145,9814,5.55,122538248,5836305493.75,53489925.37,47.63,2.29,https://www.argentina.gob.ar/sites/default/files/datos_urbanos_ppt_-_11._noviembre_2023.pdf
+2024-01,144,9825,6.51,98855341,6149479840.17,44309135.97,62.21,2.23,https://argentina.gob.ar/sites/default/files/datos_urbanos_ppt_-_01._enero_2024.pdf
+2024-02,144,9760,6.44,90206765,18947680440.78,40972051.44,210.05,2.2,https://argentina.gob.ar/sites/default/files/datos_urbanos_ppt_-_02._febrero_2024.pdf
+2024-03,144,9757,6.43,104016470,24249293626.43,49128964.56,233.13,2.12,https://argentina.gob.ar/sites/default/files/datos_urbanos_ppt_-_03._marzo_2024.pdf
 2024-05,144,9795,6.34,114070710,28452043415.81,52135746.84,249.42,2.19,https://argentina.gob.ar/sites/default/files/datos_urbanos_ppt_-_05._mayo_2024.pdf
+2024-06,144,9769,6.29,105497828,26394073801.36,49020136.82,250.19,2.15,https://argentina.gob.ar/sites/default/files/datos_urbanos_ppt_-_06._junio_2024.pdf
 2024-07,144,9749,6.3,112522838,28644965969.9,52943463.3,254.6,2.1,https://argentina.gob.ar/sites/default/files/datos_urbanos_ppt_-_07._julio_2024.pdf

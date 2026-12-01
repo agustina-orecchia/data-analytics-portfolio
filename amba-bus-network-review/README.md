@@ -16,7 +16,7 @@ Everything here is public data. Sources are listed at the end.
 
 | | |
 |---|---|
-| Data quality | SUBE matches CNRT's published monthly passenger totals to within **0.07%** across four months checked |
+| Data quality | SUBE matches CNRT's published monthly passenger totals to within **0.07%** in all 12 months checked |
 | Demand, 2024 vs 2023 | Weekday boardings **-3.6%** (4.49m to 4.33m a day). Saturdays **-8.7%**, Sundays **-2.3%** |
 | Supply, May 2024 vs May 2023 | Passengers **-5.4%**, kilometres operated **-3.5%**, fleet **-0.4%**. Passengers per km (IPK) **2.23 to 2.19**, then **2.10** in July |
 | Line level | Median line **-3%**, but 10 lines lost more than 10%. All 5 lines of one operator fell, by **14.5%** combined |
@@ -27,14 +27,15 @@ Everything here is public data. Sources are listed at the end.
 
 ### 1. The open data is good enough to plan with
 
-CNRT (the national transport regulator) publishes a monthly report with passengers, fleet and kilometres for the national lines. Summing the SUBE open data for the same months gives:
+CNRT (the national transport regulator) publishes a monthly report with passengers, fleet and kilometres for the national lines. I compared the SUBE open data with 12 of those reports, six from each year ([full table](outputs/reconciliation_cnrt.csv)):
 
 | Month | CNRT passengers | SUBE boardings | Difference |
 |---|---|---|---|
-| May 2023 | 120,618,997 | 120,592,055 | -0.02% |
-| Nov 2023 | 122,538,248 | 122,538,316 | 0.00% |
-| May 2024 | 114,070,710 | 114,147,135 | +0.07% |
-| Jul 2024 | 112,522,838 | 112,510,210 | -0.01% |
+| Jan 2023 | 93,100,573 | 93,054,707 | -0.05% |
+| Mar 2024 | 104,016,470 | 103,951,969 | -0.06% |
+| May 2024 | 114,070,710 | 114,147,135 | +0.07% (largest) |
+| Nov 2023 | 122,538,248 | 122,538,316 | 0.00% (smallest) |
+| **All 12 months** | | | **average 0.03%, never above 0.07%** |
 
 That check is a pipeline test: if a future file drifts more than 0.5% from the published total, the build fails.
 
@@ -124,5 +125,5 @@ python 05_analysis.py
 
 - SUBE: cantidad de transacciones (usos) por fecha, 2023 and 2024, Ministerio de Transporte, [datos.gob.ar](https://datos.gob.ar/dataset/transporte-sube---cantidad-transacciones-usos-por-fecha)
 - CNRT routes of national lines in the metropolitan region (`lineas_jn_rmba_cnrt.kml`), [datos.transporte.gob.ar](https://datos.transporte.gob.ar)
-- CNRT monthly urban transport reports (fleet, km, passengers, IPK): [May 2023](https://www.argentina.gob.ar/sites/default/files/datos_urbanos_ppt_-_05_mayo_2023.pdf), [Nov 2023](https://www.argentina.gob.ar/sites/default/files/datos_urbanos_ppt_-_11._noviembre_2023.pdf), [May 2024](https://argentina.gob.ar/sites/default/files/datos_urbanos_ppt_-_05._mayo_2024.pdf), [Jul 2024](https://argentina.gob.ar/sites/default/files/datos_urbanos_ppt_-_07._julio_2024.pdf)
+- CNRT monthly urban transport reports (fleet, km, passengers, IPK) for 12 months of 2023-2024, each linked in [ref/cnrt_published_totals.csv](ref/cnrt_published_totals.csv)
 - Fare changes and strike dates: press coverage listed with links in [ref/known_events.csv](ref/known_events.csv)

@@ -1,5 +1,13 @@
 year_month,cnrt_passengers,sube_boardings,difference,source_url
+2023-01,93100573,93054707.0,-0.0004926500291249081,https://www.argentina.gob.ar/sites/default/files/datos_urbanos_ppt_-_01_enero_2023.pdf
+2023-02,90019200,89973036.0,-0.0005128239308946902,https://www.argentina.gob.ar/sites/default/files/datos_urbanos_ppt_-_02_febrero_2023.pdf
+2023-03,120462584,120465732.0,2.613259566142112e-05,https://www.argentina.gob.ar/sites/default/files/datos_urbanos_ppt_-_03_marzo_2023.pdf
 2023-05,120618997,120592055.0,-0.00022336448378856844,https://www.argentina.gob.ar/sites/default/files/datos_urbanos_ppt_-_05_mayo_2023.pdf
+2023-09,122670581,122699706.0,0.00023742448892449808,https://www.argentina.gob.ar/sites/default/files/datos_urbanos_ppt_-_09._septiembre_2023.pdf
 2023-11,122538248,122538316.0,5.549287762640631e-07,https://www.argentina.gob.ar/sites/default/files/datos_urbanos_ppt_-_11._noviembre_2023.pdf
+2024-01,98855341,98847713.0,-7.716325615625408e-05,https://argentina.gob.ar/sites/default/files/datos_urbanos_ppt_-_01._enero_2024.pdf
+2024-02,90206765,90184177.0,-0.00025040250584307255,https://argentina.gob.ar/sites/default/files/datos_urbanos_ppt_-_02._febrero_2024.pdf
+2024-03,104016470,103951969.0,-0.0006201037201127857,https://argentina.gob.ar/sites/default/files/datos_urbanos_ppt_-_03._marzo_2024.pdf
 2024-05,114070710,114147135.0,0.0006699791734443572,https://argentina.gob.ar/sites/default/files/datos_urbanos_ppt_-_05._mayo_2024.pdf
+2024-06,105497828,105436682.0,-0.0005795948709010901,https://argentina.gob.ar/sites/default/files/datos_urbanos_ppt_-_06._junio_2024.pdf
 2024-07,112522838,112510210.0,-0.00011222610649053166,https://argentina.gob.ar/sites/default/files/datos_urbanos_ppt_-_07._julio_2024.pdf

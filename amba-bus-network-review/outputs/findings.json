@@ -1,6 +1,6 @@
 {
   "reconciliation": {
-    "months": 4,
+    "months": 12,
     "max_abs_difference": 0.00067
   },
   "demand_supply": {
