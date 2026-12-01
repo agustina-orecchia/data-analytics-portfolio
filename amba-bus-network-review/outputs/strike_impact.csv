@@ -1,0 +1,5 @@
+date,event,baseline,actual,share_of_normal,boardings_lost,lines_at_50pct_or_more,source_url
+2023-07-07,UTA bus strike (24 hours; a dissident group started the afternoon before),4704392,406529,0.086,4297863,0,https://eleconomista.com.ar/actualidad/rige-paro-colectivos-24-horas-hay-servicio-amba-seis-provincias-n64009
+2024-01-24,CGT general strike (buses ran most of the day),3735422,2372369,0.635,1363052,130,https://www.c5n.com/sociedad/segundo-paro-general-cgt-milei-vivo-9-mayo-2024
+2024-04-11,UTA bus strike in AMBA (lifted at midnight; DOTA and some groups kept running),4527698,1408820,0.311,3118878,43,https://www.ambito.com/paro-colectivos-el-amba-varias-lineas-no-prestaran-servicio-las-0-n5961036
+2024-05-09,CGT general strike with UTA adhesion (some lines kept running),4527780,464769,0.103,4063010,0,https://www.iprofesional.com/economia/405665-el-gobierno-multara-a-las-empresas-de-colectivos-que-no-operen-por-el-paro-de-la-cgt

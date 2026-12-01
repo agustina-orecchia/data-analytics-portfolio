@@ -1,0 +1,262 @@
+{
+  "reconciliation": {
+    "months": 4,
+    "max_abs_difference": 0.00067
+  },
+  "demand_supply": {
+    "weekday_change": -0.036,
+    "saturday_change": -0.087,
+    "sunday_change": -0.023,
+    "weekday_avg_2023": 4488645,
+    "weekday_avg_2024": 4329224,
+    "worst_month": 4,
+    "worst_month_change": -0.072,
+    "cnrt_may": {
+      "passengers_change": -0.054,
+      "km_change": -0.035,
+      "fleet_change": -0.0044,
+      "avg_fare_multiple": 6.5,
+      "ipk_2023": 2.23,
+      "ipk_2024": 2.19,
+      "ipk_jul_2024": 2.1,
+      "fleet_2024": 9795,
+      "fleet_age_2023": 5.92,
+      "fleet_age_2024": 6.34
+    }
+  },
+  "lines": {
+    "lines_scored": 134,
+    "median_change": -0.03,
+    "p25_change": -0.068,
+    "lines_down_over_10pct": 10,
+    "worst_lines": [
+      {
+        "line_id": "158",
+        "current_operator": "EL PUENTE S.A.T.",
+        "change": -0.21
+      },
+      {
+        "line_id": "129",
+        "current_operator": "LA CENTRAL DE VICENTE LOPEZ S.A.",
+        "change": -0.193
+      },
+      {
+        "line_id": "114",
+        "current_operator": "LA CENTRAL DE VICENTE LOPEZ S.A.",
+        "change": -0.154
+      },
+      {
+        "line_id": "145",
+        "current_operator": "ROSARIO GUARANI SA",
+        "change": -0.137
+      },
+      {
+        "line_id": "180",
+        "current_operator": "LA VECINAL DE MATANZA SACI. DE MICROOMNIBUS",
+        "change": -0.137
+      }
+    ],
+    "corr_change_vs_corridor_km": -0.03,
+    "worst_multi_line_operator": "LA CENTRAL DE VICENTE LOPEZ S.A.",
+    "worst_operator_lines": 5,
+    "worst_operator_change": -0.145,
+    "worst_operator_line_ids": [
+      "129",
+      "114",
+      "062",
+      "143",
+      "061"
+    ],
+    "lines_up_over_15pct": [
+      "051",
+      "008"
+    ],
+    "excluded_partial_coverage": [
+      "005"
+    ]
+  },
+  "strikes": {
+    "events": [
+      {
+        "date": "2023-07-07",
+        "event": "UTA bus strike (24 hours; a dissident group started the afternoon before)",
+        "baseline": "4704392",
+        "actual": "406529",
+        "share_of_normal": "0.086",
+        "boardings_lost": "4297863",
+        "lines_at_50pct_or_more": "0",
+        "source_url": "https://eleconomista.com.ar/actualidad/rige-paro-colectivos-24-horas-hay-servicio-amba-seis-provincias-n64009"
+      },
+      {
+        "date": "2024-01-24",
+        "event": "CGT general strike (buses ran most of the day)",
+        "baseline": "3735422",
+        "actual": "2372369",
+        "share_of_normal": "0.635",
+        "boardings_lost": "1363052",
+        "lines_at_50pct_or_more": "130",
+        "source_url": "https://www.c5n.com/sociedad/segundo-paro-general-cgt-milei-vivo-9-mayo-2024"
+      },
+      {
+        "date": "2024-04-11",
+        "event": "UTA bus strike in AMBA (lifted at midnight; DOTA and some groups kept running)",
+        "baseline": "4527698",
+        "actual": "1408820",
+        "share_of_normal": "0.311",
+        "boardings_lost": "3118878",
+        "lines_at_50pct_or_more": "43",
+        "source_url": "https://www.ambito.com/paro-colectivos-el-amba-varias-lineas-no-prestaran-servicio-las-0-n5961036"
+      },
+      {
+        "date": "2024-05-09",
+        "event": "CGT general strike with UTA adhesion (some lines kept running)",
+        "baseline": "4527780",
+        "actual": "464769",
+        "share_of_normal": "0.103",
+        "boardings_lost": "4063010",
+        "lines_at_50pct_or_more": "0",
+        "source_url": "https://www.iprofesional.com/economia/405665-el-gobierno-multara-a-las-empresas-de-colectivos-que-no-operen-por-el-paro-de-la-cgt"
+      }
+    ],
+    "lines_running_11apr": [
+      "006",
+      "007",
+      "008",
+      "009",
+      "020",
+      "021",
+      "023",
+      "024",
+      "025",
+      "026",
+      "028",
+      "031",
+      "044",
+      "050",
+      "051",
+      "056",
+      "074",
+      "076",
+      "078",
+      "079",
+      "080",
+      "084",
+      "087",
+      "091",
+      "100",
+      "101",
+      "107",
+      "108",
+      "111",
+      "115",
+      "117",
+      "127",
+      "130",
+      "132",
+      "134",
+      "135",
+      "146",
+      "150",
+      "161",
+      "164",
+      "168",
+      "177",
+      "188"
+    ],
+    "announced_9may_also_ran_11apr": 25,
+    "announced_9may_count": 27,
+    "announced_9may_ran_9may": 0
+  },
+  "network": {
+    "median_overlap_share": 0.883,
+    "median_density": 769,
+    "low_quartile_density": 555,
+    "stale_partner_routes": [
+      {
+        "line_id": "119",
+        "top_partner": "112"
+      },
+      {
+        "line_id": "164",
+        "top_partner": "165"
+      }
+    ],
+    "review_lines": [
+      {
+        "line_id": "129",
+        "top_partner": "195",
+        "partner_share": 0.507,
+        "boardings_per_corridor_km": 87.056
+      },
+      {
+        "line_id": "195",
+        "top_partner": "129",
+        "partner_share": 0.784,
+        "boardings_per_corridor_km": 90.387
+      },
+      {
+        "line_id": "086",
+        "top_partner": "008",
+        "partner_share": 0.599,
+        "boardings_per_corridor_km": 161.757
+      },
+      {
+        "line_id": "163",
+        "top_partner": "136",
+        "partner_share": 0.596,
+        "boardings_per_corridor_km": 172.639
+      },
+      {
+        "line_id": "193",
+        "top_partner": "086",
+        "partner_share": 0.792,
+        "boardings_per_corridor_km": 236.659
+      },
+      {
+        "line_id": "096",
+        "top_partner": "088",
+        "partner_share": 0.613,
+        "boardings_per_corridor_km": 330.587
+      },
+      {
+        "line_id": "153",
+        "top_partner": "136",
+        "partner_share": 0.551,
+        "boardings_per_corridor_km": 413.52
+      },
+      {
+        "line_id": "056",
+        "top_partner": "086",
+        "partner_share": 0.6,
+        "boardings_per_corridor_km": 433.187
+      }
+    ]
+  },
+  "weekend": {
+    "median_saturday_share": 0.591,
+    "median_sunday_share": 0.341,
+    "network_sunday_share_2024": 0.357,
+    "lowest_sunday_lines": [
+      {
+        "line_id": "163",
+        "sunday_share": 0.126
+      },
+      {
+        "line_id": "185",
+        "sunday_share": 0.134
+      },
+      {
+        "line_id": "074",
+        "sunday_share": 0.152
+      },
+      {
+        "line_id": "062",
+        "sunday_share": 0.173
+      },
+      {
+        "line_id": "061",
+        "sunday_share": 0.187
+      }
+    ]
+  }
+}
