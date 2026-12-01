@@ -11,6 +11,7 @@ con.execute("""CREATE OR REPLACE TABLE bronze_sube AS
                SELECT * FROM read_csv('data/bronze/sube_national_bus_daily.csv.gz', all_varchar = true)""")
 con.execute("""CREATE OR REPLACE TABLE ref_route_metrics AS
                SELECT * FROM read_csv('data/bronze/route_metrics.csv', types = {'line_id': 'VARCHAR', 'top_partner': 'VARCHAR'})""")
+con.execute("CREATE OR REPLACE TABLE ref_line_mergers AS SELECT * FROM read_csv('ref/line_mergers.csv', all_varchar = true)")
 con.execute("CREATE OR REPLACE TABLE ref_cnrt_published AS SELECT * FROM read_csv_auto('ref/cnrt_published_totals.csv')")
 for layer in ["silver", "gold"]:
     con.execute(Path(f"sql/{layer}.sql").read_text())

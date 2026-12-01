@@ -22,16 +22,19 @@ SELECT
     num BETWEEN 8000 AND 8199                                 AS is_alt_code
 FROM parsed;
 
+-- Lines that were absorbed into another are reported under the surviving line,
+-- so a merger doesn't read as a jump in demand (ref/line_mergers.csv)
 CREATE OR REPLACE TABLE silver_line_day AS
 SELECT
     CAST(s."DIA_TRANSPORTE" AS DATE)                          AS service_date,
-    l.line_id,
+    coalesce(m.new_line_id, l.line_id)                        AS line_id,
     sum(CAST(s."CANTIDAD" AS BIGINT))                         AS boardings,
     count(*)                                                  AS source_rows,
     bool_or(l.is_alt_code)                                    AS has_alt_code_rows,
     string_agg(DISTINCT s."NOMBRE_EMPRESA", ' | ')            AS operators
 FROM bronze_sube s
 JOIN silver_line_label l ON l.raw_label = s."LINEA" AND l.operator = s."NOMBRE_EMPRESA"
+LEFT JOIN ref_line_mergers m ON m.old_line_id = l.line_id
 WHERE l.is_amba                    -- 9xx lines run in other provinces
 GROUP BY ALL;
 

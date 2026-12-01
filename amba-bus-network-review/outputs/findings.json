@@ -56,7 +56,7 @@
         "change": -0.137
       }
     ],
-    "corr_change_vs_corridor_km": -0.03,
+    "corr_change_vs_corridor_km": -0.13,
     "worst_multi_line_operator": "LA CENTRAL DE VICENTE LOPEZ S.A.",
     "worst_operator_lines": 5,
     "worst_operator_change": -0.145,
@@ -68,22 +68,19 @@
       "061"
     ],
     "lines_up_over_15pct": [
-      "051",
-      "008"
+      "051"
     ],
-    "excluded_partial_coverage": [
-      "005"
-    ]
+    "excluded_partial_coverage": []
   },
   "strikes": {
     "events": [
       {
         "date": "2023-07-07",
         "event": "UTA bus strike (24 hours; a dissident group started the afternoon before)",
-        "baseline": "4704392",
+        "baseline": "4704948",
         "actual": "406529",
         "share_of_normal": "0.086",
-        "boardings_lost": "4297863",
+        "boardings_lost": "4298420",
         "lines_at_50pct_or_more": "0",
         "source_url": "https://eleconomista.com.ar/actualidad/rige-paro-colectivos-24-horas-hay-servicio-amba-seis-provincias-n64009"
       },
@@ -172,6 +169,10 @@
     "median_density": 769,
     "low_quartile_density": 555,
     "stale_partner_routes": [
+      {
+        "line_id": "132",
+        "top_partner": "005"
+      },
       {
         "line_id": "119",
         "top_partner": "112"

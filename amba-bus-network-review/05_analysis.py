@@ -163,7 +163,7 @@ ax.grid(axis="x", visible=False)
 ax.legend(frameon=False, loc="upper left")
 top_clip = v[v.change * 100 > 20]
 for i, r in top_clip.iterrows():
-    ax.annotate(f"line {r.line_id}: +{r.change * 100:.0f}%, took over ex-line 005 (off scale)", (i, 20), xytext=(-8, -4),
+    ax.annotate(f"line {r.line_id}: +{r.change * 100:.0f}% (off scale)", (i, 20), xytext=(-8, -4),
                 textcoords="offset points", ha="right", va="top", fontsize=8, color=INK2)
 fig.savefig(IMG / "line_change_by_operator.png")
 plt.close(fig)

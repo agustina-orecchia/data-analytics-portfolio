@@ -53,9 +53,9 @@ Supply didn't follow demand down. Between May 2023 and May 2024 the fleet went f
 
 Across the 134 lines with full coverage in both years, the median line lost 3%. A quarter lost more than 6.8%, and 10 lost more than 10%.
 
-- **Route length didn't explain it.** The correlation between a line's change and its corridor length is -0.03. Longer trips cost more under the distance-based fare, but long lines didn't lose more riders than short ones.
+- **Route length barely explained it.** The correlation between a line's change and its corridor length is -0.13: longer lines lost slightly more, but length accounts for under 2% of the variation between lines. Longer trips cost more under the distance-based fare, yet that wasn't what separated the big losers.
 - **Operator did.** All five lines run by La Central de Vicente López fell, by 8% to 19% each and 14.5% combined. When every line of one operator drops together, frequency or reliability at that operator is the first thing to check, before the fare.
-- **The biggest "gain" is a merger.** Line 8 is up 84% because it took over the former line 5 (same operator) at the end of 2023. Combined, the two lines fell 5.7%. The [scorecard](outputs/line_scorecard.csv) flags lines with partial coverage so this kind of change isn't read as demand.
+- **Mergers are handled before the comparison.** Line 8 took over the former line 5 (same operator) at the end of 2023. Compared separately, line 8 looked up 84%. The pipeline now reports line 5's boardings under line 8 ([ref/line_mergers.csv](ref/line_mergers.csv)), and the combined line fell 4.6%, in line with the network.
 
 ### 4. Strikes: two days near zero, and 11 April showed which operators kept running
 
