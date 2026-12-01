@@ -77,7 +77,10 @@ From the CNRT route map, each line's corridor is the union of its outbound branc
 - **Overlap:** how much of the corridor runs within 60 m of another line. Overlap is the norm in a dense network (the median is 88%). What matters is when most of a line runs on top of a single other line.
 - **Density:** weekday boardings per corridor km (median 769).
 
-[Eight lines](outputs/network_review_candidates.csv) share at least half their corridor with one partner and are in the bottom quarter for density (under 555 boardings per km). Lines 129 and 195 are each other's main partner: 78% of line 195's corridor runs alongside line 129, and both carry under 100 boardings per corridor km. Line 129 also lost 19% of its riders in 2024. These are candidates for a frequency or branch review, not conclusions. Overlap on paper can hide different stops or different times of day.
+[Eight lines](outputs/network_review_candidates.csv) share at least half their corridor with one partner and are in the bottom quarter for density (under 555 boardings per km). Lines 129 and 195 are each other's main partner: 78% of line 195's corridor runs alongside line 129, and both carry under 100 boardings per corridor km. Line 129 also lost 19% of its riders in 2024. Both run the Buenos Aires to La Plata corridor:
+
+![Lines 129 and 195](images/review_lines_129_195.png)
+ These are candidates for a frequency or branch review, not conclusions. Overlap on paper can hide different stops or different times of day.
 
 Two lines share all their corridor with a route that has no boardings in SUBE (164 with 165, 119 with 112). Those are stale entries in the route file, so they are excluded rather than flagged.
 
@@ -94,6 +97,7 @@ Sunday demand is 36% of a weekday across the network (median line 34%; Saturdays
 | 3 | [03_build_warehouse.py](03_build_warehouse.py) | DuckDB: [silver](sql/silver.sql) cleans and maps line labels; [gold](sql/gold.sql) builds `dim_date` (with a same-weekday baseline), `dim_line` and `fact_line_day`. Exports Parquet for Power BI |
 | 4 | [04_test_data.py](04_test_data.py) | 11 tests, including the CNRT reconciliation and "no boardings lost between bronze and silver" |
 | 5 | [05_analysis.py](05_analysis.py) | The five questions above. Tables to `outputs/`, charts to `images/` |
+| 6 | [06_map_review_lines.py](06_map_review_lines.py) | Map of the top pair on the network review list (lines 129 and 195) |
 
 ```bash
 pip install -r requirements.txt
@@ -102,6 +106,7 @@ python 02_route_metrics.py
 python 03_build_warehouse.py
 python 04_test_data.py
 python 05_analysis.py
+python 06_map_review_lines.py
 ```
 
 ## Definitions
